@@ -1,0 +1,31 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+
+vector<int> rd(vector<int>nums){
+vector<int> vec;
+for(int i = 0; i < nums.size(); i++){
+    bool found = false;
+    for(int j = 0; j < vec.size();j++){
+    if(nums[i]==nums[j+1]){
+        found = true;
+        break;
+        
+        }
+        
+    }
+    if(!found){
+        vec.push_back(nums[i]);
+        }
+}
+return vec;
+    }
+int main(){
+vector<int>result = {1,1,2,4,3,3,4};
+vector<int>b = rd(result);
+for(int i = 0; i<b.size();i++){
+cout << b[i]<< " " ;
+}
+}

@@ -1,0 +1,43 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+float aritmetiskaOperacija(int a){
+    float n;
+    float y;
+    string x;
+    cout << "Ievadi pirmo skaitli: ";
+    cin >> n;
+    cout << "Ievadi otro skaitli: ";
+    cin >> y;
+    cout << "Ievadi aritmetisko operaciju(reizinasana, dalisana, saskaitisana, atnemsana): ";
+    cin >> x;
+    if(x == "reizinasana"){
+        
+     return n*y;
+        }
+    else if (x == "dalisana"){
+    
+     return n/y;
+        }
+    else if(x == "saskaitisana"){
+        
+     return n+y;
+        }
+    else if(x == "atnemsana"){
+        
+     return n-y;
+        }
+    else{
+        return 0;
+        }
+    }
+
+
+int main() {
+
+cout << aritmetiskaOperacija(0);
+
+
+}

@@ -1,0 +1,23 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+
+
+bool par(int x){
+    if(x%2 == 0){
+        return true;
+        }
+    else{
+        return false;
+        }
+    
+    }
+int main() {
+ int skaitlis;
+ cout << "ievadi skaitli: ";
+ cin >> skaitlis;
+ cout << endl;
+ cout << "skaitlis " << skaitlis << " ir para:" << boolalpha<<par(skaitlis)<<endl;
+}

@@ -1,0 +1,28 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+int main() {
+string a = "Turpentine turtles";
+vector<char>p = {'a', 'i', 'o', 'u', 'e'};
+vector<char>result = {};
+
+    for(int i = 0; i < a.size();i++){
+    for(int j = 0; j< a.size();j++){
+    if (a[i] == p[j]){
+result.push_back(p[j]);
+
+}
+
+
+}
+if(a[i] == 'e'){
+    result.push_back('e');;
+   }
+ else if(a[i] == 'u'){
+  result.push_back('u');}
+}
+for(int i=0; i<result.size();i++){
+cout<< result[i];    }
+
+}

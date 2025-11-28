@@ -1,0 +1,26 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+void needs_water(int days, bool suc){
+
+if (days > 3 && suc == false){
+cout << "time to water";
+    }
+else if (days < 12 && suc == true){
+    cout << "dont water";
+    }
+else if(days >= 13 && suc == true){
+    cout << "lil bit water";
+    }
+else {cout << "dont water";}
+}
+
+int main() {
+int days;
+bool suc;
+cin>>days;
+cin>>suc;
+needs_water(days, suc);
+
+}

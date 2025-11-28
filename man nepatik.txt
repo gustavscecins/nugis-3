@@ -1,0 +1,19 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+vector<int> first_three_multiples(int num){
+vector<int>vec;
+vec.push_back(num * 1);
+vec.push_back(num * 2);
+vec.push_back(num * 3);
+return vec;
+    }
+int main() {
+
+vector<int> result;
+result = first_three_multiples(7);
+for(int i = 0; i<result.size();i++){
+cout << result[i] << " " << endl;
+}
+}

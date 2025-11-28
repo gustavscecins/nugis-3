@@ -1,0 +1,43 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+int atrastMax(vector<int>vec){
+    int x = 0;
+    for(int i = 0; i<vec.size();i++){
+     
+     if(vec[i]>x){
+         x = vec[i];
+         }
+    }
+    return x;
+}
+
+int main() {
+vector<int>max = {3, 5, 9, 2, 8};
+
+cout << atrastMax(max);
+
+
+}
+
+//Savadaks veids kas strada ar negativiemn skaitliem
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+int atrastMax(vector<int>vec){
+    int x = vec[0];
+    for(int i = 0; i<vec.size();i++){
+     if(vec[i]>x){
+         x = vec[i];
+         }
+    }
+    return x;
+}
+int main() {
+vector<int>max = {3, -5, 9, 2, -8};
+cout << atrastMax(max);
+}

@@ -1,0 +1,25 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+int summalidz(int a){
+    int summa = 0;
+    for(int i = 0; i <= a; i++){
+        
+        summa = i + summa;
+    if (a == i){
+        cout << i << "=";
+        break;
+        }
+    cout << i << "+";
+        }
+    return summa;
+    }
+
+int main() {
+   int n;
+    cout<< "ievadi skaitli: ";
+    cin>>n;
+    cout << summalidz(n) << endl;
+}

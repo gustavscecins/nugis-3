@@ -1,0 +1,15 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+double av(double num2, double num1){
+return (num1 + num2)/2;
+    }
+int main() {
+double num1;
+double num2;
+
+cin >> num1;
+cin >> num2;
+cout << av(num1,num2);
+}

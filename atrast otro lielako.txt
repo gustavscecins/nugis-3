@@ -1,0 +1,37 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+
+int atrastmax(vector<int>max){
+    int x = 0;
+    for(int i = 0; i<max.size();i++){
+     
+     if(max[i]>x){
+         x = max[i];
+         }
+    }
+    return x;
+}
+int atrastotr(vector<int>otr){
+    vector<int>max = {3, 5, 9, 2, 8};
+atrastmax(max);
+    
+    int y = otr[0];
+    for(int i = 0; i<otr.size();i++){
+        
+        if(otr[i]>y&&otr[i]<atrastmax(max)){
+            y = otr[i];
+            }
+        }
+    return y;
+    }
+
+
+int main(){
+
+vector<int>otr = {3, 5, 9, 2, 8};
+
+cout << atrastotr(otr);
+}

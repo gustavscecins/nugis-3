@@ -1,0 +1,65 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+int main(){
+while(true){
+    int sk1;
+    int sk2;
+    int liel;
+    int maz;
+    int x;
+    int y;
+    bool izv;
+    cout << "Ievadi pirmo naturalo skaitli:" << endl;
+    cin >> sk1;
+    cout << "Ievadi otro naturalo skaitli: "<< endl;
+    cin >> sk2;
+    cout << endl;
+    
+    if(sk1 <= 0 || sk2 <= 0){
+        cout << "Nepiederos skaitlis meginat velreiz!" << endl;
+        }
+       // if un else parbauda kurs ir lielaks un pieskir to mainigajam 
+    if(sk1 > sk2){
+        
+        liel = sk1;
+        maz = sk2;
+        }
+    else{
+        liel = sk2;
+        maz = sk1;
+        }
+        //parbauda kuri skaitli lidz lielakajam iedotajam dalas ar lielako
+ for(int i = 1;i<=liel; i++){
+     if (liel % i == 0 && i <= maz){
+         
+         x = i;
+         
+         }
+    // parbauda kuri dalas ar mazako lidz dotajam mazakajam
+ for(int j = 1; j<=maz; j++){
+     if (maz % i == 0 && i <= maz){
+         
+         y = j;
+         
+         }
+         if (x == y){
+        
+    cout << x << " ";
+    
+        }
+     }
+
+     }
+     
+cout << endl;
+cout << "Vai velaties meginat velreiz?(Ja-1 / Ne-0)" << endl;
+cin >> izv;
+    if(izv == false){
+        
+        break;
+        }
+    }
+    
+}
